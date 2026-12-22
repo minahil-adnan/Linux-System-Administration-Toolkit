@@ -1,0 +1,39 @@
+[2026-11-29 22:53:38] System information displayed
+[2026-11-29 22:54:01] fork demo: 2 children created and completed
+[2026-11-29 22:56:50] System information displayed
+[2026-11-29 23:00:36] Displayed running processes
+[2026-11-29 23:05:36] Searched process: sleep
+[2026-11-29 23:06:34] Terminate attempted on PID 1521
+[2026-11-29 23:08:01] Created file test.txt
+[2026-11-29 23:08:55] Created directory MyFolder
+[2026-11-29 23:10:30] Renamed test.txt to renamed_test.txt
+[2026-11-29 23:13:29] Deleted renamed_test.txt
+[2026-11-29 23:13:56] fork demo: 2 children created and completed
+[2026-11-29 23:14:22] exec demo executed
+[2026-11-29 23:15:17] Sync demo: wait/waitpid/exit status
+[2026-11-29 23:15:42] Zombie demo
+[2026-11-29 23:16:13] Orphan demo
+[2026-11-29 23:17:48] chmod 755 main.cpp
+[2026-11-29 23:18:58] Permission analyzer on main.cpp
+[2026-11-29 23:19:20] Multiple child management
+[2026-11-29 23:19:44] Health report generated
+[2026-11-29 23:20:05] Integration challenge completed
+[2026-12-07 13:58:54] System information displayed
+[2026-12-07 13:59:48] Displayed running processes
+[2026-12-07 14:00:09] Searched process: mile
+[2026-12-07 14:00:44] Created file mile
+[2026-12-07 14:05:54] Copied mile to k
+[2026-12-07 14:05:56] fork demo: 2 children created and completed
+[2026-12-07 14:07:09] exec demo executed
+[2026-12-07 14:56:09] System information displayed
+[2026-12-07 15:10:00] System information displayed
+[2026-12-07 15:14:23] Sync demo: wait/waitpid/exit status
+[2026-12-07 15:14:32] Zombie demo
+[2026-12-07 15:14:50] Orphan demo
+[2026-12-07 15:47:02] System information displayed
+[2026-12-07 15:49:04] Displayed running processes
+[2026-12-07 15:49:40] Searched process: 346
+[2026-12-07 15:50:01] Searched process: 258
+[2026-12-07 15:52:01] exec demo executed
+[2026-12-07 15:53:01] exec demo executed
+[2026-12-07 15:54:45] Sync demo: wait/waitpid/exit status
